@@ -31,7 +31,7 @@ export default function Hero() {
 
             <div className="flex items-center justify-start gap-2 mt-6">
               <a
-                href="https://app.pagarme.com/signup"
+                href="https://app.newagepag.com.br/sign-in"
                 className="bg-brand-gradient shadow-[inset_0px_4px_4px_0px_rgba(0,0,0,0.25)] rounded-full px-6 py-3 text-white items-center justify-center gap-2 hidden sm:flex hover:opacity-90 transition-opacity"
               >
                 Criar conta

@@ -20,14 +20,14 @@ export default function Header() {
           variant="outline"
           className="bg-transparent border-brand-purple shadow-[inset_0px_4px_4px_0px_rgba(0,0,0,0.25)] rounded-full text-white text-xs sm:text-sm px-3 sm:px-4 hover:bg-brand-purple/20"
         >
-          <Link href="#">Entrar</Link>
+          <Link href="https://app.newagepag.com.br/sign-in">Entrar</Link>
         </Button>
 
         <Button
           asChild
           className="bg-brand-gradient shadow-[inset_0px_4px_4px_0px_rgba(0,0,0,0.25)] rounded-full text-white text-xs sm:text-sm px-3 sm:px-4 hover:opacity-90 transition-opacity hidden sm:flex"
         >
-          <Link href="#" className="flex items-center gap-2">
+          <Link href="https://app.newagepag.com.br/sign-in" className="flex items-center gap-2">
             Criar conta
             <ChevronRight className="w-4 h-4" />
           </Link>
